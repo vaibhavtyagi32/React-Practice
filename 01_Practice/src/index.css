@@ -47,3 +47,10 @@ body{
     font-size: 24px;
     margin-bottom: 10px;
 }
+
+.navbar{
+    background-color: lightblue;
+    height: 70px;
+    margin: 5px;
+    padding: 10px;
+}
